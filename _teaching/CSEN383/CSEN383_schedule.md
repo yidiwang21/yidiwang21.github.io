@@ -38,7 +38,7 @@ All labs are released on a Thursday and due two weeks later, on a Thursday.
 | 7 | Thu, 11/5 | File Systems II |  |  |
 | 8 | Tue, 11/10 | Cloud Storage; Intro to eBPF | OSTEP 48, 49; *GFS* | **Lab 3 due** · **Lab 4 out** |
 | 8 | Thu, 11/12 | Virtualization  | *Xen* |  |
-| 9 | Tue, 11/17 | Security and Isolation |  | **Quiz 5** |
+| 9 | Tue, 11/17 | Docker |  | **Quiz 5** |
 | 9 | Thu, 11/19 | Slack day / finish remaining material |  |  |
 | — | 11/23–27 | *Thanksgiving — no class, no activity* |  |  |
 | 10 | Tue, 12/1 | Review and Wrap-up |  | **Quiz 6** · **Lab 4 due** |
