@@ -21,14 +21,14 @@ Note: The names of our lab members are underlined.
 
 ## Peer-Reviewed Publications
 
-* <u>Yidi Wang</u>, Cong Liu, Daniel Wong, Hyoseung Kim
-    **GPU Context-Aware Real-Time Scheduling: New Approaches and Improved Analysis**
+* <u>Yidi Wang</u>, Cong Liu, Daniel Wong, Hyoseung Kim.  
+    **GPU Context-Aware Real-Time Scheduling: New Approaches and Improved Analysis**. 
     In IEEE Transactions on Parallel and Distributed Systems (TPDS), 2026 (just accepted).
-    
+
 * Mohsen Karimi, <u>Yidi Wang</u>, Youngbin Kim, Yoojin Lim, Hyoseung Kim.  
     **CARTOS: A Charging-Aware Real-Time Operating System for Intermittent Batteryless Devices.**  
     In IEEE Transactions on Emerging Topics in Computing (TETC), 2025.
-    <!-- [[Paper](https://arxiv.org/abs/2311.07227)] -->
+    [[Paper](https://arxiv.org/abs/2311.07227)]
 
 * <u>Haopeng Gao</u>, Hyunjong Choi and <u>Yidi Wang</u>.  
     **Work-in-Progress: Modeling and Analysis of Inference Latency on USB Edge TPUs.**  
