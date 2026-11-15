@@ -31,9 +31,13 @@ Besides, I also work on ensuring the reliable system operation on intermittently
 ## Research Keywords
 Real-Time Systems, Cyber-Physical Systems, Embedded Systems, GPUs, Autonomous Systems, Edge Serving Systems, ML Serving Systems, Energy-Efficiency, Improved Analysis
 
-## Students
-* Haopeng Gao (MS; W25 - Present)
-* Yinmingren Fu (MS; W25 - Present)
-* Rawan Bekheet (MS; W26 - Present)
-* Dhruv Patel (UG; W25 - Present)
-* Nolan Jue (UG; F25 - Present)
+## Current Lab Members and Mentees
+* Haopeng "Hayden" Gao (MS, 2026; PhD) Fall 2026 - Present
+* Yuanxi "Erich" Li (UG) Spring 2026 - Present
+* Manomay Saggeri (UG) Spring 2026 - Present
+
+## Former Lab Members and Mentees
+* Yinmingren Fu (MS) 2025 - 2026
+* Rawan Bekheet (MS) 2026
+* Dhruv Patel (UG) 2025 - 2026
+* Nolan Jue (UG) 2025-2026
