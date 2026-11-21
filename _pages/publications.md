@@ -21,9 +21,13 @@ Note: The names of our lab members are underlined.
 
 ## Peer-Reviewed Publications
 
+* Hyunjong Choi, Hyunhee Kwak, <u>Yidi Wang</u>.
+    **Priority-Driven Chain-Aware Scheduling for Periodic Real-Time Tasks**. 
+    In ACM/SIGAPP Symposium On Applied Computing (SAC), 2027 (Just accepted)
+
 * <u>Yidi Wang</u>, Cong Liu, Daniel Wong, Hyoseung Kim.  
-    **GPU Context-Aware Real-Time Scheduling: New Approaches and Improved Analysis**. 
-    In IEEE Transactions on Parallel and Distributed Systems (TPDS), 2026 (just accepted).
+    **GPU Context-Aware Real-Time Scheduling: New Approaches and Improved Analysis**.  
+    In IEEE Transactions on Parallel and Distributed Systems (TPDS), 2026 (Just accepted).
 
 * Mohsen Karimi, <u>Yidi Wang</u>, Youngbin Kim, Yoojin Lim, Hyoseung Kim.  
     **CARTOS: A Charging-Aware Real-Time Operating System for Intermittent Batteryless Devices.**  

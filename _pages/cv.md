@@ -30,9 +30,12 @@ redirect_from:
 
 ### Technical Program Committee
 
+* ACM/IEEE Design Automation Conference (DAC), 2027
+* ACM/SIGAPP Symposium On Applied Computing (SAC), 2027
+* IEEE Real-Time Systems Symposium, Artifact Evaluation (RTSS-AE), 2025 
 * ACM/IEEE Design Automation Conference (DAC), 2026
 * IEEE Real-Time Systems Symposium, Brief Presentations (RTSS-BP), 2025 
-* IEEE Real-Time Systems Symposium, 2025 
+* IEEE Real-Time Systems Symposium (RTSS), 2025 
 * IEEE Real-Time Systems Symposium, Brief Presentations (RTSS-BP), 2024 
 * IEEE Real-Time and Embedded Technology and Applications Symposium, Brief Presentations (RTAS-BP), 2024 
 
