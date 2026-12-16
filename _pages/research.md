@@ -33,6 +33,7 @@ Real-Time Systems, Cyber-Physical Systems, Embedded Systems, GPUs, Autonomous Sy
 
 ## Current Lab Members and Mentees
 * Haopeng "Hayden" Gao (MS, 2026; PhD) Fall 2026 - Present
+* Haofeng Kou (PhD; co-advised with [Prof. Yi Fang](https://www.cse.scu.edu/~yfang/index.html)) Fall 2026 - Present
 * Yuanxi "Erich" Li (UG) Spring 2026 - Present
 * Manomay Saggeri (UG) Spring 2026 - Present
 
