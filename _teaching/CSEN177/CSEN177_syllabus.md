@@ -20,7 +20,7 @@ This course introduces the principles and practice of operating system design: p
 ## Logistics
 
 * **Instructor:** Yidi Wang (yidi.wang (at) scu (dot) edu)
-* **Class hours:** M W F | 10:30 AM - 11:35 AM at 215 Heafey Hall 215
+* **Class hours:** M W F | 10:30 AM - 11:35 AM at Heafey Hall 215
 * **Office hours:** W | 11:45 AM - 12:45 PM at Bergin Hall 209
 * **Lab (CSEN 177L):** contact your TA for lab questions.
     * CSEN 177L-1: W | 5:30 PM - 8:15 PM | Jingrui Zhou
