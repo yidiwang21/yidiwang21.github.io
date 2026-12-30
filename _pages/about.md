@@ -33,8 +33,8 @@ During my time at UCR, I have several publications in premier conference in the 
 
 Feel free to reach out to me for research discussions or potential collaborations — I am always open to new ideas and partnerships!
 
-## Office Hours (Fall 2026)
-* Tuesday 3:40 PM - 4:40 PM (In Person) | 2:40 PM - 3:40 PM (By Appointment)
+## Office Hours (Winter 2027)
+* Wednesday 11:45 AM - 12:45 PM (In Person) or by Appointment
 
 ## Prospective Students
 <!-- <span style="color:red">I am looking for a PhD student highly interested in systems research, starting at Fall 2026</span> (
