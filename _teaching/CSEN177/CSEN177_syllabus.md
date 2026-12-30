@@ -23,10 +23,12 @@ This course introduces the principles and practice of operating system design: p
 * **Class hours:** M W F | 10:30 AM - 11:35 AM at Heafey Hall 215
 * **Office hours:** W | 11:45 AM - 12:45 PM at Bergin Hall 209
 * **Lab (CSEN 177L):** contact your TA for lab questions.
-    * CSEN 177L-1: W | 5:30 PM - 8:15 PM | Jingrui Zhou
-    * CSEN 177L-2: F | 2:15 PM - 5:00 PM | Davis Robertson
-    * CSEN 177L-3: W | 2:15 PM - 5:00 PM | Hongyu Shi
-    * CSEN 177L-4: W | 5:30 PM - 8:15 PM | Parth Bhalerao
+    * 177L-1 | W    |	5:30 PM	- 8:15 PM	|   Jingrui Zhou
+    * 177L-2 | F	|   2:15 PM	- 5:00 PM	|   Hudson Strauss
+    * 177L-3 | W	|   2:15 PM	- 5:00 PM	|   Parth Bhalerao
+    * 177L-4 | W	|   5:30 PM	- 8:15 PM	|   Parth Bhalerao
+    * 177L-5 | Th	|   2:15 PM	- 5:00 PM	|   Vedica Umesh Rao
+    * 177L-6 | Th	|   5:30 PM	- 8:15 PM	|   Greg Grigoropoulos
 
 ## Prerequisites
 
