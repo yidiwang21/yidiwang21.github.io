@@ -11,9 +11,11 @@ author_profile: false
 ## Santa Clara University
 * [CSEN 383: Advanced Operating Systems]({{ base_path }}/teaching/CSEN383_syllabus/)
 	* Fall 2026
-* CSEN (COEN) 283: Operating Systems
+* CSEN 283: Operating Systems
 	* Winter 2025, Spring 2025, Fall 2025
-* CSEN (COEN) 20: Introduction to Embedded Systems
+* [CSEN 177: Operating Systems]({{ base_path }}/teaching/CSEN177_syllabus/)
+	* Winter 2027
+* CSEN 20: Introduction to Embedded Systems
 	* Fall 2024, Winter 2026, Spring 2026
 
 
