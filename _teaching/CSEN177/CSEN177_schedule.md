@@ -24,16 +24,16 @@ You are recommended to read [*Operating Systems: Three Easy Pieces (OSTEP)*](htt
 | Fri, 1/15 | Concurrency | HW2 out | OSTEP 28 |
 | Mon, 1/18 | *No class (Happy MLK Day!)* |  |  |
 | Wed, 1/20 | Synchronization (1) | **Quiz 2** | OSTEP 29 |
-| Fri, 1/22 | Synchronization (2) | HW3 out |  |
-| Mon, 1/25 | Synchronization (3) |  | OSTEP 31 |
-| Wed, 1/27 | Monitors | **Quiz 3** | OSTEP 30 |
-| Fri, 1/29 | Scheduling | HW4 out | OSTEP 7, 8 |
-| Mon, 2/1 | Scheduling/deadlock |  | OSTEP 9, 10 |
-| Wed, 2/3 | Deadlock | **Quiz 4** · HW5 out | OSTEP 32 |
-| Fri, 2/5 | Deadlock (2) |  | OSTEP 32 |
-| Mon, 2/8 | Exam review |  |  |
-| Wed, 2/10 | **Midterm 1** |  |  |
-| Fri, 2/12 | Introduction to memory |  | OSTEP 17 |
+| Fri, 1/22 | Synchronization (2) | HW3 out | OSTEP 31 |
+| Mon, 1/25 | Monitors |  | OSTEP 30 |
+| Wed, 1/27 | Scheduling | **Quiz 3** | OSTEP 7, 8 |
+| Fri, 1/29 | Scheduling | HW4 out | OSTEP 9, 10 |
+| Mon, 2/1 | Deadlock |  | OSTEP 32 |
+| Wed, 2/3 | Exam Review | **Quiz 4** · HW5 out |  |
+| Fri, 2/5 | **Midterm 1** |  |  |
+| Mon, 2/8 | Memory hierarchy |  |  |
+| Wed, 2/10 | Memory allocation |  |  |
+| Fri, 2/12 | Memory management |  | OSTEP 17 |
 | Mon, 2/15 | *No class (Presidents’ Day)* |  |  |
 | Wed, 2/17 | Memory management | **Quiz 5** | OSTEP 13–15, 17 |
 | Fri, 2/19 | Paging | HW6 out | OSTEP 18–20 |
