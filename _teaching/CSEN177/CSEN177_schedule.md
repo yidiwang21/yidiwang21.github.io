@@ -7,7 +7,8 @@ author_profile: false
 
 {% include base_path %}
 
-&nbsp; [Syllabus]({{ base_path }}/teaching/CSEN177_syllabus/) &nbsp;|&nbsp; **Schedule**
+* [Syllabus]({{ base_path }}/teaching/CSEN177_syllabus/)
+* **Schedule**
 
 ---
 
